@@ -9,3 +9,6 @@ for line in open("chat.txt"):
 print(len(names), "messages")
 for name, number in Counter(names).most_common(1):
     print(f"{name} talks the most: {number}")
+for name, number in Counter(names).most_common():
+    stars = "*" * number
+    print(name, stars)
