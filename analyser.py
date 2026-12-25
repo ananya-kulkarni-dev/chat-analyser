@@ -1,6 +1,6 @@
 from collections import Counter
 
-print("Chat Analyser")
+print("Chat Analyser: who talks the most?")
 names = []
 for line in open("chat.txt"):
     if ": " in line:
